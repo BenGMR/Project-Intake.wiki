@@ -1,7 +1,7 @@
 ##Starting a new task
 
 1. Assign yourself the task and mark it as "In Progress" in Trello
-2. Branch off of dev, Ensure the branch is named PI-[task-id]. A task of ID 3 would be named PI-3
+2. Branch off of dev, Ensure the branch is named LFT-[task-id]. A task of ID 3 would be named LFT-3
 3. Work on the task
 
 ##Working on the task
