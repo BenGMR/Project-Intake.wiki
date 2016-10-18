@@ -5,7 +5,7 @@
 3. Work on the task
 
 ##Working on the task
-* If something should be looked over then mark a commit and notify the team
+1. If something should be looked over then mark a commit and notify the team
 
 ##Finishing a task
 1. Push your final changes marked as "Ready for Test" along with a description of what should be tested and how
